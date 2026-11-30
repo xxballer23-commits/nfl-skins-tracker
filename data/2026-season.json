@@ -1,7 +1,7 @@
 {
  "version": 2,
  "season": "2026",
- "updated": "2026-11-29T19:24:05+00:00",
+ "updated": "2026-11-30T15:46:20+00:00",
  "settings": {
   "skinValue": 100,
   "bonusEnabledByWeek": {
@@ -1872,6 +1872,16 @@
    }
   },
   "12": {
+   "Cardinals-L": {
+    "result": "L",
+    "pointsFor": 17,
+    "pointsAgainst": 27
+   },
+   "Dolphins-L": {
+    "result": "L",
+    "pointsFor": 12,
+    "pointsAgainst": 23
+   },
    "Rams-W": {
     "result": "W",
     "pointsFor": 26,
@@ -1881,6 +1891,16 @@
     "result": "W",
     "pointsFor": 13,
     "pointsAgainst": 10
+   },
+   "Browns-L": {
+    "result": "L",
+    "pointsFor": 13,
+    "pointsAgainst": 16
+   },
+   "Ravens-W": {
+    "result": "L",
+    "pointsFor": 23,
+    "pointsAgainst": 26
    },
    "Lions-W": {
     "result": "L",
@@ -1892,15 +1912,85 @@
     "pointsFor": 39,
     "pointsAgainst": 38
    },
+   "Seahawks-W": {
+    "result": "L",
+    "pointsFor": 17,
+    "pointsAgainst": 20
+   },
+   "Jets-L": {
+    "result": "W",
+    "pointsFor": 23,
+    "pointsAgainst": 12
+   },
    "Chiefs-W": {
     "result": "L",
     "pointsFor": 10,
     "pointsAgainst": 13
    },
+   "Raiders-L": {
+    "result": "W",
+    "pointsFor": 16,
+    "pointsAgainst": 13
+   },
+   "Bengals-W": {
+    "result": "W",
+    "pointsFor": 19,
+    "pointsAgainst": 9
+   },
+   "Titans-L": {
+    "result": "L",
+    "pointsFor": 20,
+    "pointsAgainst": 37
+   },
+   "Patriots-W": {
+    "result": "W",
+    "pointsFor": 35,
+    "pointsAgainst": 10
+   },
+   "Chargers-W": {
+    "result": "L",
+    "pointsFor": 10,
+    "pointsAgainst": 35
+   },
+   "Texans-W": {
+    "result": "W",
+    "pointsFor": 26,
+    "pointsAgainst": 23
+   },
+   "49ers-W": {
+    "result": "W",
+    "pointsFor": 20,
+    "pointsAgainst": 17
+   },
+   "Commanders-L": {
+    "result": "W",
+    "pointsFor": 27,
+    "pointsAgainst": 17
+   },
+   "Giants-L": {
+    "result": "W",
+    "pointsFor": 34,
+    "pointsAgainst": 30
+   },
+   "Falcons-L": {
+    "result": "L",
+    "pointsFor": 14,
+    "pointsAgainst": 28
+   },
+   "Jaguars-W": {
+    "result": "W",
+    "pointsFor": 37,
+    "pointsAgainst": 20
+   },
    "Bears-W": {
     "result": "W",
     "pointsFor": 39,
     "pointsAgainst": 35
+   },
+   "Saints-L": {
+    "result": "L",
+    "pointsFor": 9,
+    "pointsAgainst": 19
    },
    "Cowboys-W": {
     "result": "L",
@@ -1921,6 +2011,11 @@
     "result": "W",
     "pointsFor": 27,
     "pointsAgainst": 5
+   },
+   "Vikings-L": {
+    "result": "W",
+    "pointsFor": 28,
+    "pointsAgainst": 14
    }
   },
   "13": {},
