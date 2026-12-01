@@ -1,7 +1,7 @@
 {
  "version": 2,
  "season": "2026",
- "updated": "2026-12-01T00:08:26+00:00",
+ "updated": "2026-12-01T22:51:45+00:00",
  "settings": {
   "skinValue": 100,
   "bonusEnabledByWeek": {
@@ -2016,6 +2016,11 @@
     "result": "W",
     "pointsFor": 28,
     "pointsAgainst": 14
+   },
+   "Panthers-L": {
+    "result": "W",
+    "pointsFor": 38,
+    "pointsAgainst": 20
    }
   },
   "13": {},

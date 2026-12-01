@@ -1,6 +1,6 @@
 {
 "season": 2026,
-"updated": "2026-12-01T00:08:26+00:00",
+"updated": "2026-12-01T22:51:45+00:00",
 "weeks": {
 "1": {
 "49ers": {
@@ -561,6 +561,12 @@
 "pointsFor": 13,
 "result": "L"
 },
+"Buccaneers": {
+"opponent": "Panthers",
+"pointsAgainst": 38,
+"pointsFor": 20,
+"result": "L"
+},
 "Cardinals": {
 "opponent": "Commanders",
 "pointsAgainst": 27,
@@ -644,6 +650,12 @@
 "pointsAgainst": 26,
 "pointsFor": 13,
 "result": "L"
+},
+"Panthers": {
+"opponent": "Buccaneers",
+"pointsAgainst": 20,
+"pointsFor": 38,
+"result": "W"
 },
 "Patriots": {
 "opponent": "Chargers",
