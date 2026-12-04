@@ -1,6 +1,6 @@
 {
 "season": 2026,
-"updated": "2026-12-03T13:33:50+00:00",
+"updated": "2026-12-04T05:22:04+00:00",
 "weeks": {
 "1": {
 "49ers": {
@@ -716,6 +716,20 @@
 "pointsAgainst": 14,
 "pointsFor": 28,
 "result": "W"
+}
+},
+"13": {
+"Chiefs": {
+"opponent": "Rams",
+"pointsAgainst": 10,
+"pointsFor": 17,
+"result": "W"
+},
+"Rams": {
+"opponent": "Chiefs",
+"pointsAgainst": 17,
+"pointsFor": 10,
+"result": "L"
 }
 },
 "2": {

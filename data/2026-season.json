@@ -1,7 +1,7 @@
 {
  "version": 2,
  "season": "2026",
- "updated": "2026-12-03T13:33:50+00:00",
+ "updated": "2026-12-04T05:22:04+00:00",
  "settings": {
   "skinValue": 100,
   "bonusEnabledByWeek": {
@@ -2023,7 +2023,18 @@
     "pointsAgainst": 20
    }
   },
-  "13": {},
+  "13": {
+   "Rams-W": {
+    "result": "L",
+    "pointsFor": 10,
+    "pointsAgainst": 17
+   },
+   "Chiefs-W": {
+    "result": "W",
+    "pointsFor": 17,
+    "pointsAgainst": 10
+   }
+  },
   "14": {},
   "15": {},
   "16": {},
