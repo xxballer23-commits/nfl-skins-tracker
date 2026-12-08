@@ -1,6 +1,6 @@
 {
 "season": 2026,
-"updated": "2026-12-08T00:35:01+00:00",
+"updated": "2026-12-08T15:41:23+00:00",
 "weeks": {
 "1": {
 "49ers": {
@@ -785,6 +785,12 @@
 "pointsFor": 20,
 "result": "L"
 },
+"Cowboys": {
+"opponent": "Seahawks",
+"pointsAgainst": 36,
+"pointsFor": 10,
+"result": "L"
+},
 "Dolphins": {
 "opponent": "Broncos",
 "pointsAgainst": 41,
@@ -850,6 +856,12 @@
 "pointsAgainst": 33,
 "pointsFor": 20,
 "result": "L"
+},
+"Seahawks": {
+"opponent": "Cowboys",
+"pointsAgainst": 10,
+"pointsFor": 36,
+"result": "W"
 },
 "Steelers": {
 "opponent": "Texans",

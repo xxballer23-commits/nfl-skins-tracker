@@ -1,7 +1,7 @@
 {
  "version": 2,
  "season": "2026",
- "updated": "2026-12-08T00:35:01+00:00",
+ "updated": "2026-12-08T15:41:23+00:00",
  "settings": {
   "skinValue": 100,
   "bonusEnabledByWeek": {
@@ -2059,6 +2059,11 @@
     "pointsFor": 38,
     "pointsAgainst": 39
    },
+   "Seahawks-W": {
+    "result": "W",
+    "pointsFor": 36,
+    "pointsAgainst": 10
+   },
    "Chiefs-W": {
     "result": "W",
     "pointsFor": 17,
@@ -2123,6 +2128,11 @@
     "result": "L",
     "pointsFor": 20,
     "pointsAgainst": 33
+   },
+   "Cowboys-W": {
+    "result": "L",
+    "pointsFor": 10,
+    "pointsAgainst": 36
    },
    "Packers-W": {
     "result": "W",
