@@ -1,7 +1,7 @@
 {
  "version": 2,
  "season": "2026",
- "updated": "2026-12-10T19:53:39+00:00",
+ "updated": "2026-12-11T04:29:20+00:00",
  "settings": {
   "skinValue": 100,
   "bonusEnabledByWeek": {
@@ -2160,7 +2160,18 @@
     "pointsAgainst": 30
    }
   },
-  "14": {},
+  "14": {
+   "Patriots-W": {
+    "result": "L",
+    "pointsFor": 9,
+    "pointsAgainst": 10
+   },
+   "Vikings-L": {
+    "result": "W",
+    "pointsFor": 10,
+    "pointsAgainst": 9
+   }
+  },
   "15": {},
   "16": {},
   "17": {},

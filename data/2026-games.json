@@ -1,6 +1,6 @@
 {
 "season": 2026,
-"updated": "2026-12-10T19:53:39+00:00",
+"updated": "2026-12-11T04:29:20+00:00",
 "weeks": {
 "1": {
 "49ers": {
@@ -885,6 +885,20 @@
 "opponent": "Panthers",
 "pointsAgainst": 17,
 "pointsFor": 30,
+"result": "W"
+}
+},
+"14": {
+"Patriots": {
+"opponent": "Vikings",
+"pointsAgainst": 10,
+"pointsFor": 9,
+"result": "L"
+},
+"Vikings": {
+"opponent": "Patriots",
+"pointsAgainst": 9,
+"pointsFor": 10,
 "result": "W"
 }
 },
