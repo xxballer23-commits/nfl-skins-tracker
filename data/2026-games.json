@@ -1,6 +1,6 @@
 {
 "season": 2026,
-"updated": "2026-12-14T02:31:24+00:00",
+"updated": "2026-12-14T21:12:27+00:00",
 "weeks": {
 "1": {
 "49ers": {
@@ -907,6 +907,12 @@
 "pointsFor": 30,
 "result": "W"
 },
+"Bills": {
+"opponent": "Packers",
+"pointsAgainst": 37,
+"pointsFor": 40,
+"result": "W"
+},
 "Broncos": {
 "opponent": "Jets",
 "pointsAgainst": 22,
@@ -984,6 +990,12 @@
 "pointsAgainst": 24,
 "pointsFor": 31,
 "result": "W"
+},
+"Packers": {
+"opponent": "Bills",
+"pointsAgainst": 40,
+"pointsFor": 37,
+"result": "L"
 },
 "Panthers": {
 "opponent": "Saints",

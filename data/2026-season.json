@@ -1,7 +1,7 @@
 {
  "version": 2,
  "season": "2026",
- "updated": "2026-12-14T02:31:24+00:00",
+ "updated": "2026-12-14T21:12:27+00:00",
  "settings": {
   "skinValue": 100,
   "bonusEnabledByWeek": {
@@ -2171,6 +2171,11 @@
     "pointsFor": 12,
     "pointsAgainst": 27
    },
+   "Bills-W": {
+    "result": "W",
+    "pointsFor": 40,
+    "pointsAgainst": 37
+   },
    "Browns-L": {
     "result": "W",
     "pointsFor": 27,
@@ -2265,6 +2270,11 @@
     "result": "L",
     "pointsFor": 35,
     "pointsAgainst": 52
+   },
+   "Packers-W": {
+    "result": "L",
+    "pointsFor": 37,
+    "pointsAgainst": 40
    },
    "Broncos-W": {
     "result": "W",
