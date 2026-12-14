@@ -1,6 +1,6 @@
 {
 "season": 2026,
-"updated": "2026-12-13T19:15:46+00:00",
+"updated": "2026-12-14T02:31:24+00:00",
 "weeks": {
 "1": {
 "49ers": {
@@ -889,10 +889,154 @@
 }
 },
 "14": {
+"49ers": {
+"opponent": "Rams",
+"pointsAgainst": 12,
+"pointsFor": 27,
+"result": "W"
+},
+"Bears": {
+"opponent": "Dolphins",
+"pointsAgainst": 23,
+"pointsFor": 29,
+"result": "W"
+},
+"Bengals": {
+"opponent": "Chiefs",
+"pointsAgainst": 20,
+"pointsFor": 30,
+"result": "W"
+},
+"Broncos": {
+"opponent": "Jets",
+"pointsAgainst": 22,
+"pointsFor": 24,
+"result": "W"
+},
+"Browns": {
+"opponent": "Falcons",
+"pointsAgainst": 13,
+"pointsFor": 27,
+"result": "W"
+},
+"Buccaneers": {
+"opponent": "Ravens",
+"pointsAgainst": 32,
+"pointsFor": 33,
+"result": "W"
+},
+"Chargers": {
+"opponent": "Raiders",
+"pointsAgainst": 18,
+"pointsFor": 41,
+"result": "W"
+},
+"Chiefs": {
+"opponent": "Bengals",
+"pointsAgainst": 30,
+"pointsFor": 20,
+"result": "L"
+},
+"Colts": {
+"opponent": "Eagles",
+"pointsAgainst": 0,
+"pointsFor": 27,
+"result": "W"
+},
+"Commanders": {
+"opponent": "Texans",
+"pointsAgainst": 19,
+"pointsFor": 22,
+"result": "W"
+},
+"Dolphins": {
+"opponent": "Bears",
+"pointsAgainst": 29,
+"pointsFor": 23,
+"result": "L"
+},
+"Eagles": {
+"opponent": "Colts",
+"pointsAgainst": 27,
+"pointsFor": 0,
+"result": "L"
+},
+"Falcons": {
+"opponent": "Browns",
+"pointsAgainst": 27,
+"pointsFor": 13,
+"result": "L"
+},
+"Giants": {
+"opponent": "Seahawks",
+"pointsAgainst": 38,
+"pointsFor": 10,
+"result": "L"
+},
+"Jets": {
+"opponent": "Broncos",
+"pointsAgainst": 24,
+"pointsFor": 22,
+"result": "L"
+},
+"Lions": {
+"opponent": "Titans",
+"pointsAgainst": 24,
+"pointsFor": 31,
+"result": "W"
+},
+"Panthers": {
+"opponent": "Saints",
+"pointsAgainst": 35,
+"pointsFor": 52,
+"result": "W"
+},
 "Patriots": {
 "opponent": "Vikings",
 "pointsAgainst": 10,
 "pointsFor": 9,
+"result": "L"
+},
+"Raiders": {
+"opponent": "Chargers",
+"pointsAgainst": 41,
+"pointsFor": 18,
+"result": "L"
+},
+"Rams": {
+"opponent": "49ers",
+"pointsAgainst": 27,
+"pointsFor": 12,
+"result": "L"
+},
+"Ravens": {
+"opponent": "Buccaneers",
+"pointsAgainst": 33,
+"pointsFor": 32,
+"result": "L"
+},
+"Saints": {
+"opponent": "Panthers",
+"pointsAgainst": 52,
+"pointsFor": 35,
+"result": "L"
+},
+"Seahawks": {
+"opponent": "Giants",
+"pointsAgainst": 10,
+"pointsFor": 38,
+"result": "W"
+},
+"Texans": {
+"opponent": "Commanders",
+"pointsAgainst": 22,
+"pointsFor": 19,
+"result": "L"
+},
+"Titans": {
+"opponent": "Lions",
+"pointsAgainst": 31,
+"pointsFor": 24,
 "result": "L"
 },
 "Vikings": {
