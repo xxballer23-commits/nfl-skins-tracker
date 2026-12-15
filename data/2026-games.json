@@ -1,6 +1,6 @@
 {
 "season": 2026,
-"updated": "2026-12-14T21:12:27+00:00",
+"updated": "2026-12-15T08:45:02+00:00",
 "weeks": {
 "1": {
 "49ers": {
@@ -979,6 +979,12 @@
 "pointsFor": 10,
 "result": "L"
 },
+"Jaguars": {
+"opponent": "Steelers",
+"pointsAgainst": 9,
+"pointsFor": 27,
+"result": "W"
+},
 "Jets": {
 "opponent": "Broncos",
 "pointsAgainst": 24,
@@ -1038,6 +1044,12 @@
 "pointsAgainst": 10,
 "pointsFor": 38,
 "result": "W"
+},
+"Steelers": {
+"opponent": "Jaguars",
+"pointsAgainst": 27,
+"pointsFor": 9,
+"result": "L"
 },
 "Texans": {
 "opponent": "Commanders",

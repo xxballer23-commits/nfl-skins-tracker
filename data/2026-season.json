@@ -1,7 +1,7 @@
 {
  "version": 2,
  "season": "2026",
- "updated": "2026-12-14T21:12:27+00:00",
+ "updated": "2026-12-15T08:45:02+00:00",
  "settings": {
   "skinValue": 100,
   "bonusEnabledByWeek": {
@@ -2261,6 +2261,11 @@
     "pointsFor": 13,
     "pointsAgainst": 27
    },
+   "Jaguars-W": {
+    "result": "W",
+    "pointsFor": 27,
+    "pointsAgainst": 9
+   },
    "Bears-W": {
     "result": "W",
     "pointsFor": 29,
@@ -2280,6 +2285,11 @@
     "result": "W",
     "pointsFor": 24,
     "pointsAgainst": 22
+   },
+   "Steelers-W": {
+    "result": "L",
+    "pointsFor": 9,
+    "pointsAgainst": 27
    },
    "Vikings-L": {
     "result": "W",
