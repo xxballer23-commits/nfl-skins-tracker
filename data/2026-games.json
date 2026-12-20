@@ -1,6 +1,6 @@
 {
 "season": 2026,
-"updated": "2026-12-19T15:56:51+00:00",
+"updated": "2026-12-20T10:15:14+00:00",
 "weeks": {
 "1": {
 "49ers": {
@@ -1077,11 +1077,35 @@
 "pointsFor": 31,
 "result": "W"
 },
+"Bears": {
+"opponent": "Bills",
+"pointsAgainst": 34,
+"pointsFor": 28,
+"result": "L"
+},
+"Bills": {
+"opponent": "Bears",
+"pointsAgainst": 28,
+"pointsFor": 34,
+"result": "W"
+},
 "Chargers": {
 "opponent": "49ers",
 "pointsAgainst": 31,
 "pointsFor": 21,
 "result": "L"
+},
+"Eagles": {
+"opponent": "Seahawks",
+"pointsAgainst": 25,
+"pointsFor": 17,
+"result": "L"
+},
+"Seahawks": {
+"opponent": "Eagles",
+"pointsAgainst": 17,
+"pointsFor": 25,
+"result": "W"
 }
 },
 "2": {

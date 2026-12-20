@@ -1,7 +1,7 @@
 {
  "version": 2,
  "season": "2026",
- "updated": "2026-12-19T15:56:51+00:00",
+ "updated": "2026-12-20T10:15:14+00:00",
  "settings": {
   "skinValue": 100,
   "bonusEnabledByWeek": {
@@ -2303,6 +2303,21 @@
    }
   },
   "15": {
+   "Bills-W": {
+    "result": "W",
+    "pointsFor": 34,
+    "pointsAgainst": 28
+   },
+   "Eagles-W": {
+    "result": "L",
+    "pointsFor": 17,
+    "pointsAgainst": 25
+   },
+   "Seahawks-W": {
+    "result": "W",
+    "pointsFor": 25,
+    "pointsAgainst": 17
+   },
    "Chargers-W": {
     "result": "L",
     "pointsFor": 21,
@@ -2312,6 +2327,11 @@
     "result": "W",
     "pointsFor": 31,
     "pointsAgainst": 21
+   },
+   "Bears-W": {
+    "result": "L",
+    "pointsFor": 28,
+    "pointsAgainst": 34
    }
   },
   "16": {},
