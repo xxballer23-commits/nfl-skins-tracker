@@ -1,6 +1,6 @@
 {
 "season": 2026,
-"updated": "2026-12-20T16:13:23+00:00",
+"updated": "2026-12-21T12:00:14+00:00",
 "weeks": {
 "1": {
 "49ers": {
@@ -1083,16 +1083,70 @@
 "pointsFor": 28,
 "result": "L"
 },
+"Bengals": {
+"opponent": "Panthers",
+"pointsAgainst": 45,
+"pointsFor": 20,
+"result": "L"
+},
 "Bills": {
 "opponent": "Bears",
 "pointsAgainst": 28,
 "pointsFor": 34,
 "result": "W"
 },
+"Broncos": {
+"opponent": "Raiders",
+"pointsAgainst": 30,
+"pointsFor": 31,
+"result": "W"
+},
+"Browns": {
+"opponent": "Giants",
+"pointsAgainst": 21,
+"pointsFor": 13,
+"result": "L"
+},
+"Buccaneers": {
+"opponent": "Saints",
+"pointsAgainst": 32,
+"pointsFor": 20,
+"result": "L"
+},
+"Cardinals": {
+"opponent": "Jets",
+"pointsAgainst": 35,
+"pointsFor": 14,
+"result": "L"
+},
 "Chargers": {
 "opponent": "49ers",
 "pointsAgainst": 31,
 "pointsFor": 21,
+"result": "L"
+},
+"Colts": {
+"opponent": "Titans",
+"pointsAgainst": 20,
+"pointsFor": 14,
+"result": "L"
+},
+"Commanders": {
+"opponent": "Falcons",
+"pointsAgainst": 22,
+"pointsFor": 21,
+"result": "L"
+},
+"Cowboys": {
+"opponent": "Rams",
+"pointsAgainst": 30,
+"pointsFor": 23,
+"result": "L"
+},
+"Dolphins": {
+"opponent": "Packers",
+"pointsAgainst": 28,
+"pointsFor": 7,
 "result": "L"
 },
 "Eagles": {
@@ -1101,11 +1155,101 @@
 "pointsFor": 17,
 "result": "L"
 },
+"Falcons": {
+"opponent": "Commanders",
+"pointsAgainst": 21,
+"pointsFor": 22,
+"result": "W"
+},
+"Giants": {
+"opponent": "Browns",
+"pointsAgainst": 13,
+"pointsFor": 21,
+"result": "W"
+},
+"Jaguars": {
+"opponent": "Texans",
+"pointsAgainst": 10,
+"pointsFor": 16,
+"result": "W"
+},
+"Jets": {
+"opponent": "Cardinals",
+"pointsAgainst": 14,
+"pointsFor": 35,
+"result": "W"
+},
+"Lions": {
+"opponent": "Vikings",
+"pointsAgainst": 24,
+"pointsFor": 27,
+"result": "W"
+},
+"Packers": {
+"opponent": "Dolphins",
+"pointsAgainst": 7,
+"pointsFor": 28,
+"result": "W"
+},
+"Panthers": {
+"opponent": "Bengals",
+"pointsAgainst": 20,
+"pointsFor": 45,
+"result": "W"
+},
+"Raiders": {
+"opponent": "Broncos",
+"pointsAgainst": 31,
+"pointsFor": 30,
+"result": "L"
+},
+"Rams": {
+"opponent": "Cowboys",
+"pointsAgainst": 23,
+"pointsFor": 30,
+"result": "W"
+},
+"Ravens": {
+"opponent": "Steelers",
+"pointsAgainst": 13,
+"pointsFor": 13,
+"result": "T"
+},
+"Saints": {
+"opponent": "Buccaneers",
+"pointsAgainst": 20,
+"pointsFor": 32,
+"result": "W"
+},
 "Seahawks": {
 "opponent": "Eagles",
 "pointsAgainst": 17,
 "pointsFor": 25,
 "result": "W"
+},
+"Steelers": {
+"opponent": "Ravens",
+"pointsAgainst": 13,
+"pointsFor": 13,
+"result": "T"
+},
+"Texans": {
+"opponent": "Jaguars",
+"pointsAgainst": 16,
+"pointsFor": 10,
+"result": "L"
+},
+"Titans": {
+"opponent": "Colts",
+"pointsAgainst": 14,
+"pointsFor": 20,
+"result": "W"
+},
+"Vikings": {
+"opponent": "Lions",
+"pointsAgainst": 27,
+"pointsFor": 24,
+"result": "L"
 }
 },
 "2": {
