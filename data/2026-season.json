@@ -1,7 +1,7 @@
 {
  "version": 2,
  "season": "2026",
- "updated": "2026-12-21T20:18:41+00:00",
+ "updated": "2026-12-22T11:48:33+00:00",
  "settings": {
   "skinValue": 100,
   "bonusEnabledByWeek": {
@@ -2353,6 +2353,11 @@
     "pointsFor": 35,
     "pointsAgainst": 14
    },
+   "Chiefs-W": {
+    "result": "L",
+    "pointsFor": 20,
+    "pointsAgainst": 23
+   },
    "Raiders-L": {
     "result": "L",
     "pointsFor": 30,
@@ -2367,6 +2372,11 @@
     "result": "W",
     "pointsFor": 20,
     "pointsAgainst": 14
+   },
+   "Patriots-W": {
+    "result": "W",
+    "pointsFor": 23,
+    "pointsAgainst": 20
    },
    "Chargers-W": {
     "result": "L",

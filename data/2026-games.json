@@ -1,6 +1,6 @@
 {
 "season": 2026,
-"updated": "2026-12-21T20:18:41+00:00",
+"updated": "2026-12-22T11:48:33+00:00",
 "weeks": {
 "1": {
 "49ers": {
@@ -1125,6 +1125,12 @@
 "pointsFor": 21,
 "result": "L"
 },
+"Chiefs": {
+"opponent": "Patriots",
+"pointsAgainst": 23,
+"pointsFor": 20,
+"result": "L"
+},
 "Colts": {
 "opponent": "Titans",
 "pointsAgainst": 20,
@@ -1195,6 +1201,12 @@
 "opponent": "Bengals",
 "pointsAgainst": 20,
 "pointsFor": 45,
+"result": "W"
+},
+"Patriots": {
+"opponent": "Chiefs",
+"pointsAgainst": 20,
+"pointsFor": 23,
 "result": "W"
 },
 "Raiders": {
