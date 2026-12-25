@@ -1,6 +1,6 @@
 {
 "season": 2026,
-"updated": "2026-12-24T17:49:28+00:00",
+"updated": "2026-12-25T11:39:11+00:00",
 "weeks": {
 "1": {
 "49ers": {
@@ -1262,6 +1262,20 @@
 "pointsAgainst": 27,
 "pointsFor": 24,
 "result": "L"
+}
+},
+"16": {
+"Eagles": {
+"opponent": "Texans",
+"pointsAgainst": 17,
+"pointsFor": 13,
+"result": "L"
+},
+"Texans": {
+"opponent": "Eagles",
+"pointsAgainst": 13,
+"pointsFor": 17,
+"result": "W"
 }
 },
 "2": {

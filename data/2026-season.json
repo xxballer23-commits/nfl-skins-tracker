@@ -1,7 +1,7 @@
 {
  "version": 2,
  "season": "2026",
- "updated": "2026-12-24T17:49:28+00:00",
+ "updated": "2026-12-25T11:39:11+00:00",
  "settings": {
   "skinValue": 100,
   "bonusEnabledByWeek": {
@@ -2454,7 +2454,18 @@
     "pointsAgainst": 20
    }
   },
-  "16": {},
+  "16": {
+   "Eagles-W": {
+    "result": "L",
+    "pointsFor": 13,
+    "pointsAgainst": 17
+   },
+   "Texans-W": {
+    "result": "W",
+    "pointsFor": 17,
+    "pointsAgainst": 13
+   }
+  },
   "17": {},
   "18": {},
   "WC": {},
