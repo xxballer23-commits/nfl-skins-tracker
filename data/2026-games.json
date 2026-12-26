@@ -1,6 +1,6 @@
 {
 "season": 2026,
-"updated": "2026-12-25T17:50:32+00:00",
+"updated": "2026-12-26T11:06:44+00:00",
 "weeks": {
 "1": {
 "49ers": {
@@ -1265,11 +1265,47 @@
 }
 },
 "16": {
+"Bears": {
+"opponent": "Packers",
+"pointsAgainst": 19,
+"pointsFor": 21,
+"result": "W"
+},
+"Bills": {
+"opponent": "Broncos",
+"pointsAgainst": 20,
+"pointsFor": 24,
+"result": "W"
+},
+"Broncos": {
+"opponent": "Bills",
+"pointsAgainst": 24,
+"pointsFor": 20,
+"result": "L"
+},
 "Eagles": {
 "opponent": "Texans",
 "pointsAgainst": 17,
 "pointsFor": 13,
 "result": "L"
+},
+"Packers": {
+"opponent": "Bears",
+"pointsAgainst": 21,
+"pointsFor": 19,
+"result": "L"
+},
+"Rams": {
+"opponent": "Seahawks",
+"pointsAgainst": 20,
+"pointsFor": 13,
+"result": "L"
+},
+"Seahawks": {
+"opponent": "Rams",
+"pointsAgainst": 13,
+"pointsFor": 20,
+"result": "W"
 },
 "Texans": {
 "opponent": "Eagles",
