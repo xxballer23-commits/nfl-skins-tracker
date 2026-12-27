@@ -1,6 +1,6 @@
 {
 "season": 2026,
-"updated": "2026-12-26T16:53:20+00:00",
+"updated": "2026-12-27T11:16:10+00:00",
 "weeks": {
 "1": {
 "49ers": {
@@ -1271,6 +1271,12 @@
 "pointsFor": 21,
 "result": "W"
 },
+"Bengals": {
+"opponent": "Colts",
+"pointsAgainst": 23,
+"pointsFor": 41,
+"result": "W"
+},
 "Bills": {
 "opponent": "Broncos",
 "pointsAgainst": 20,
@@ -1282,6 +1288,18 @@
 "pointsAgainst": 24,
 "pointsFor": 20,
 "result": "L"
+},
+"Colts": {
+"opponent": "Bengals",
+"pointsAgainst": 41,
+"pointsFor": 23,
+"result": "L"
+},
+"Commanders": {
+"opponent": "Vikings",
+"pointsAgainst": 10,
+"pointsFor": 17,
+"result": "W"
 },
 "Eagles": {
 "opponent": "Texans",
@@ -1312,6 +1330,12 @@
 "pointsAgainst": 13,
 "pointsFor": 17,
 "result": "W"
+},
+"Vikings": {
+"opponent": "Commanders",
+"pointsAgainst": 17,
+"pointsFor": 10,
+"result": "L"
 }
 },
 "2": {
