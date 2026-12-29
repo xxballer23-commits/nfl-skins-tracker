@@ -1,6 +1,6 @@
 {
 "season": 2026,
-"updated": "2026-12-28T21:34:21+00:00",
+"updated": "2026-12-29T12:49:47+00:00",
 "weeks": {
 "1": {
 "49ers": {
@@ -1361,6 +1361,12 @@
 "pointsFor": 9,
 "result": "L"
 },
+"Giants": {
+"opponent": "Lions",
+"pointsAgainst": 17,
+"pointsFor": 10,
+"result": "L"
+},
 "Jaguars": {
 "opponent": "Cowboys",
 "pointsAgainst": 24,
@@ -1371,6 +1377,12 @@
 "opponent": "Patriots",
 "pointsAgainst": 0,
 "pointsFor": 34,
+"result": "W"
+},
+"Lions": {
+"opponent": "Giants",
+"pointsAgainst": 10,
+"pointsFor": 17,
 "result": "W"
 },
 "Packers": {

@@ -1,7 +1,7 @@
 {
  "version": 2,
  "season": "2026",
- "updated": "2026-12-28T21:34:21+00:00",
+ "updated": "2026-12-29T12:49:47+00:00",
  "settings": {
   "skinValue": 100,
   "bonusEnabledByWeek": {
@@ -2485,6 +2485,11 @@
     "pointsFor": 23,
     "pointsAgainst": 20
    },
+   "Lions-W": {
+    "result": "W",
+    "pointsFor": 17,
+    "pointsAgainst": 10
+   },
    "Eagles-W": {
     "result": "L",
     "pointsFor": 13,
@@ -2544,6 +2549,11 @@
     "result": "W",
     "pointsFor": 17,
     "pointsAgainst": 10
+   },
+   "Giants-L": {
+    "result": "L",
+    "pointsFor": 10,
+    "pointsAgainst": 17
    },
    "Falcons-L": {
     "result": "L",
