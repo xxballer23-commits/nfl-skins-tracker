@@ -1,6 +1,6 @@
 {
 "season": 2026,
-"updated": "2026-12-31T18:52:15+00:00",
+"updated": "2027-01-01T12:58:00+00:00",
 "weeks": {
 "1": {
 "49ers": {
@@ -1455,6 +1455,20 @@
 "opponent": "Commanders",
 "pointsAgainst": 17,
 "pointsFor": 10,
+"result": "L"
+}
+},
+"17": {
+"Bengals": {
+"opponent": "Ravens",
+"pointsAgainst": 30,
+"pointsFor": 37,
+"result": "W"
+},
+"Ravens": {
+"opponent": "Bengals",
+"pointsAgainst": 37,
+"pointsFor": 30,
 "result": "L"
 }
 },

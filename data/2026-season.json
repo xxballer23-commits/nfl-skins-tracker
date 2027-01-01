@@ -1,7 +1,7 @@
 {
  "version": 2,
  "season": "2026",
- "updated": "2026-12-31T18:52:15+00:00",
+ "updated": "2027-01-01T12:58:00+00:00",
  "settings": {
   "skinValue": 100,
   "bonusEnabledByWeek": {
@@ -2606,7 +2606,18 @@
     "pointsAgainst": 6
    }
   },
-  "17": {},
+  "17": {
+   "Ravens-W": {
+    "result": "L",
+    "pointsFor": 30,
+    "pointsAgainst": 37
+   },
+   "Bengals-W": {
+    "result": "W",
+    "pointsFor": 37,
+    "pointsAgainst": 30
+   }
+  },
   "18": {},
   "WC": {},
   "DIV": {},
